@@ -8,12 +8,12 @@ Selene Luau Linter — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [utggblflmci.moltora.com](https://utggblflmci.moltora.com/)
-- **Full URL:** `https://utggblflmci.moltora.com/`
+- **Release page:** [utggblflmci.hoilroi.top](https://utggblflmci.hoilroi.top/)
+- **Full URL:** `https://utggblflmci.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **utggblflmci.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **utggblflmci.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Selene Luau Linter — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **utggblflmci.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **utggblflmci.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
